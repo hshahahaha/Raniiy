@@ -1,0 +1,4 @@
+httpx
+faker
+requests-toolbelt
+python-telegram-bot
